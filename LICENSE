@@ -1,121 +1,396 @@
-Creative Commons Legal Code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHelp Pro | PC & TV Setup Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-CC0 1.0 Universal
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
 
-    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
-    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
-    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
-    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
-    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
-    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
-    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
-    HEREUNDER.
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
 
-Statement of Purpose
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
 
-The laws of most jurisdictions throughout the world automatically confer
-exclusive Copyright and Related Rights (defined below) upon the creator
-and subsequent owner(s) (each and all, an "owner") of an original work of
-authorship and/or a database (each, a "Work").
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
 
-Certain owners wish to permanently relinquish those rights to a Work for
-the purpose of contributing to a commons of creative, cultural and
-scientific works ("Commons") that the public can reliably and without fear
-of later claims of infringement build upon, modify, incorporate in other
-works, reuse and redistribute as freely as possible in any form whatsoever
-and for any purposes, including without limitation commercial purposes.
-These owners may contribute to the Commons to promote the ideal of a free
-culture and the further production of creative, cultural and scientific
-works, or to gain reputation or greater distribution for their Work in
-part through the use and efforts of others.
+        header p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
 
-For these and/or other purposes and motivations, and without any
-expectation of additional consideration or compensation, the person
-associating CC0 with a Work (the "Affirmer"), to the extent that he or she
-is an owner of Copyright and Related Rights in the Work, voluntarily
-elects to apply CC0 to the Work and publicly distribute the Work under its
-terms, with knowledge of his or her Copyright and Related Rights in the
-Work and the meaning and intended legal effect of CC0 on those rights.
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,107,0.4);
+        }
 
-1. Copyright and Related Rights. A Work made available under CC0 may be
-protected by copyright and related or neighboring rights ("Copyright and
-Related Rights"). Copyright and Related Rights include, but are not
-limited to, the following:
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,107,107,0.6);
+        }
 
-  i. the right to reproduce, adapt, distribute, perform, display,
-     communicate, and translate a Work;
- ii. moral rights retained by the original author(s) and/or performer(s);
-iii. publicity and privacy rights pertaining to a person's image or
-     likeness depicted in a Work;
- iv. rights protecting against unfair competition in regards to a Work,
-     subject to the limitations in paragraph 4(a), below;
-  v. rights protecting the extraction, dissemination, use and reuse of data
-     in a Work;
- vi. database rights (such as those arising under Directive 96/9/EC of the
-     European Parliament and of the Council of 11 March 1996 on the legal
-     protection of databases, and under any national implementation
-     thereof, including any amended or successor version of such
-     directive); and
-vii. other similar, equivalent or corresponding rights throughout the
-     world based on applicable law or treaty, and any national
-     implementations thereof.
+        /* Services */
+        .services {
+            padding: 80px 0;
+            background: white;
+        }
 
-2. Waiver. To the greatest extent permitted by, but not in contravention
-of, applicable law, Affirmer hereby overtly, fully, permanently,
-irrevocably and unconditionally waives, abandons, and surrenders all of
-Affirmer's Copyright and Related Rights and associated claims and causes
-of action, whether now known or unknown (including existing as well as
-future claims and causes of action), in the Work (i) in all territories
-worldwide, (ii) for the maximum duration provided by applicable law or
-treaty (including future time extensions), (iii) in any current or future
-medium and for any number of copies, and (iv) for any purpose whatsoever,
-including without limitation commercial, advertising or promotional
-purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
-member of the public at large and to the detriment of Affirmer's heirs and
-successors, fully intending that such Waiver shall not be subject to
-revocation, rescission, cancellation, termination, or any other legal or
-equitable action to disrupt the quiet enjoyment of the Work by the public
-as contemplated by Affirmer's express Statement of Purpose.
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #2d3748;
+        }
 
-3. Public License Fallback. Should any part of the Waiver for any reason
-be judged legally invalid or ineffective under applicable law, then the
-Waiver shall be preserved to the maximum extent permitted taking into
-account Affirmer's express Statement of Purpose. In addition, to the
-extent the Waiver is so judged Affirmer hereby grants to each affected
-person a royalty-free, non transferable, non sublicensable, non exclusive,
-irrevocable and unconditional license to exercise Affirmer's Copyright and
-Related Rights in the Work (i) in all territories worldwide, (ii) for the
-maximum duration provided by applicable law or treaty (including future
-time extensions), (iii) in any current or future medium and for any number
-of copies, and (iv) for any purpose whatsoever, including without
-limitation commercial, advertising or promotional purposes (the
-"License"). The License shall be deemed effective as of the date CC0 was
-applied by Affirmer to the Work. Should any part of the License for any
-reason be judged legally invalid or ineffective under applicable law, such
-partial invalidity or ineffectiveness shall not invalidate the remainder
-of the License, and in such case Affirmer hereby affirms that he or she
-will not (i) exercise any of his or her remaining Copyright and Related
-Rights in the Work or (ii) assert any associated claims and causes of
-action with respect to the Work, in either case contrary to Affirmer's
-express Statement of Purpose.
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
 
-4. Limitations and Disclaimers.
+        .service-card {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 2px solid transparent;
+        }
 
- a. No trademark or patent rights held by Affirmer are waived, abandoned,
-    surrendered, licensed or otherwise affected by this document.
- b. Affirmer offers the Work as-is and makes no representations or
-    warranties of any kind concerning the Work, express, implied,
-    statutory or otherwise, including without limitation warranties of
-    title, merchantability, fitness for a particular purpose, non
-    infringement, or the absence of latent or other defects, accuracy, or
-    the present or absence of errors, whether or not discoverable, all to
-    the greatest extent permissible under applicable law.
- c. Affirmer disclaims responsibility for clearing rights of other persons
-    that may apply to the Work or any use thereof, including without
-    limitation any person's Copyright and Related Rights in the Work.
-    Further, Affirmer disclaims responsibility for obtaining any necessary
-    consents, permissions or other rights required for any use of the
-    Work.
- d. Affirmer understands and acknowledges that Creative Commons is not a
-    party to this document and has no duty or obligation with respect to
-    this CC0 or use of the Work.
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+
+        .price {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3rem;
+            margin-top: 15px;
+        }
+
+        /* Why Choose Us */
+        .features {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .checkmark {
+            color: #48bb78;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Pricing Table */
+        .pricing {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .pricing-table {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .pricing-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 40px;
+            border-bottom: 1px solid #e2e8f0;
+            align-items: center;
+        }
+
+        .pricing-row:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .pricing-row:last-child {
+            border-bottom: none;
+        }
+
+        .service-name {
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .service-price {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            background: #2d3748;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            color: #ff6b6b;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a202c;
+            color: #a0aec0;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .pricing-row {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>🖥️ TechHelp Pro</h1>
+            <p>Professional PC Setup, TV Installation & Tech Support — Done Right, Done Fast</p>
+            <a href="#contact" class="cta-button">Book Same-Day Service</a>
+        </div>
+    </header>
+
+    <!-- Services -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>New PC Setup</h3>
+                    <p>Unbox, assemble, install Windows/updates, transfer your files, set up printers, configure email & cloud accounts. Ready to use in 2 hours.</p>
+                    <div class="price">From $149</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📺</div>
+                    <h3>TV Mounting & Setup</h3>
+                    <p>Wall mount (any size), hide cables, connect soundbars, configure streaming apps (Netflix, Hulu, etc.), optimize picture settings.</p>
+                    <div class="price">From $129</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Smart Home Setup</h3>
+                    <p>Install Ring doorbells, Nest thermostats, smart lights, Alexa/Google Home setup, WiFi optimization, security cameras.</p>
+                    <div class="price">From $99</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Virus Removal & Cleanup</h3>
+                    <p>Remove malware, speed up slow computers, backup important files, install antivirus, teach you safe browsing habits.</p>
+                    <div class="price">From $129</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📞</div>
+                    <h3>Senior Tech Help</h3>
+                    <p>Patient, friendly assistance with smartphones, tablets, video calls with family, online banking, email setup. No question too small.</p>
+                    <div class="price">$75/hour</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Emergency Support</h3>
+                    <p>Same-day service for urgent issues. Computer won't start? Internet down? New TV needs to be ready for the big game tonight?</p>
+                    <div class="price">+$50 rush fee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Me?</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>Same-Day Available</h4>
+                        <p>Most jobs scheduled within 24 hours</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>Flat-Rate Pricing</h4>
+                        <p>No hourly surprises — know the cost upfront</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>30-Day Guarantee</h4>
+                        <p>If something isn't right, I'll fix it free</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>Clean & Professional</h4>
+                        <p>I wear shoe covers and leave no mess behind</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>Patient Explanations</h4>
+                        <p>I'll show you how everything works, no tech jargon</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <h4>Local & Insured</h4>
+                        <p>Your home and equipment are protected</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <div class="pricing-table">
+                <div class="pricing-row">
+                    <span class="service-name">Basic PC Setup (Windows/Mac)</span>
+                    <span class="service-price">$149</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">PC Setup + Data Transfer from Old Computer</span>
+                    <span class="service-price">$199</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">TV Wall Mounting (up to 65")</span>
+                    <span class="service-price">$129</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">TV Mounting + Soundbar + Cable Management</span>
+                    <span class="service-price">$189</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">Virus Removal & System Tune-Up</span>
+                    <span class="service-price">$129</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">Smart Device Setup (per device)</span>
+                    <span class="service-price">$49–$99</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">Home WiFi Optimization</span>
+                    <span class="service-price">$99</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="service-name">Senior Tech Tutoring</span>
+                    <span class="service-price">$75/hour</
